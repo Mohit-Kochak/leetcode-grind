@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0012-integer-to-roman) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Greedy
 |  |
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0012-integer-to-roman) |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0451-sort-characters-by-frequency) |
@@ -70,6 +72,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0451-sort-characters-by-frequency) |
