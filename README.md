@@ -42,6 +42,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1480-running-sum-of-1d-array) |
 | [1550-three-consecutive-odds](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1550-three-consecutive-odds) |
+| [1672-richest-customer-wealth](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1672-richest-customer-wealth) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/2090-k-radius-subarray-averages) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1672-richest-customer-wealth](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/1672-richest-customer-wealth) |
 ## Divide and Conquer
 |  |
 | ------- |
