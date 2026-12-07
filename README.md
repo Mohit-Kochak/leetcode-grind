@@ -33,6 +33,7 @@
 | [0011-container-with-most-water](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0169-majority-element](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0169-majority-element) |
+| [0283-move-zeroes](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0283-move-zeroes) |
 | [0475-heaters](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0475-heaters) |
 | [0643-maximum-average-subarray-i](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0713-subarray-product-less-than-k) |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0011-container-with-most-water) |
+| [0283-move-zeroes](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0392-is-subsequence) |
 | [0475-heaters](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0475-heaters) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0977-squares-of-a-sorted-array) |
