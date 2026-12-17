@@ -55,6 +55,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0451-sort-characters-by-frequency) |
@@ -162,6 +163,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0145-binary-tree-postorder-traversal) |
@@ -232,4 +234,8 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0226-invert-binary-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Mohit-Kochak/leetcode-grind/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
